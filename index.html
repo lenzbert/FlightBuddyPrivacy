@@ -124,6 +124,10 @@
   .svc dl { display: grid; grid-template-columns: 112px 1fr; gap: 4px 14px; margin: 0; font-size: 15px; }
   .svc dt { color: var(--fg-3); font: 12.5px/1.9 var(--mono); }
   .svc dd { margin: 0; }
+  .svc .dop { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14.5px; }
+  .svc .dop li { margin: 0; padding: 8px 0; border-top: 1px solid var(--line); }
+  .svc .dop li:last-child { padding-bottom: 0; }
+  .dop .host { font: 12.5px var(--mono); color: var(--fg-3); overflow-wrap: anywhere; }
   .rights { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 20px; padding-left: 22px; }
   .objection { border: 2px solid var(--accent); }
   footer {
@@ -142,6 +146,8 @@
   @media print {
     body { background: #fff; background-image: none; color: #000; font-size: 11pt; }
     .box, .svc { break-inside: avoid; box-shadow: none; }
+    .svc:has(.dop) { break-inside: auto; }
+    .dop li { break-inside: avoid; }
     a { color: #000; }
   }
 </style>
@@ -153,7 +159,7 @@
   <img src="icon.png" alt="" width="56" height="56">
   <div>
     <h1>Datenschutzerklärung</h1>
-    <p class="sub">für die App Flight Buddy (Android und iOS) · Stand: 11. November 2026</p>
+    <p class="sub">für die App Flight Buddy (Android und iOS) · Stand: 29. Dezember 2026</p>
   </div>
 </header>
 
@@ -265,6 +271,32 @@
     <dt>Übermittelt</dt><dd>angezeigter Kartenausschnitt</dd>
     <dt>Datenschutz</dt><dd><a href="https://eox.at/privacy-notice/">eox.at/privacy-notice</a></dd>
   </dl>
+</article>
+<article class="svc">
+  <h4>Amtliche Luftbilder der Bundesländer</h4>
+  <p class="op">öffentliche Stellen in Deutschland; 15 Dienste für die 16 Länder</p>
+  <dl>
+    <dt>Wann</dt><dd>nur beim Kartenstil „Satellit“ und nah herangezoomt (ab Zoomstufe 12) – nur bei den Diensten der Länder, die der Kartenausschnitt zeigt</dd>
+    <dt>Übermittelt</dt><dd>angezeigter Kartenausschnitt (Kachelnummern bzw. Koordinaten des Bildausschnitts), nicht Ihr Standort. Bei Schleswig-Holstein ruft die App das Bild nicht über die Browser-Komponente, sondern wie ihre Datenabrufe ab und nennt dabei ihre App-Kennung.</dd>
+    <dt>Datenschutz</dt><dd>Erklärung des jeweiligen Betreibers (siehe unten). Sie gilt teils allgemein für dessen Webseiten; Angaben zu Protokollen und Speicherdauer stehen, soweit vorhanden, dort.</dd>
+  </dl>
+  <ul class="dop">
+    <li><strong>Baden-Württemberg:</strong> Landesamt für Geoinformation und Landentwicklung (LGL), Stuttgart<br><span class="host">owsproxy.lgl-bw.de</span> · <a href="https://www.lgl-bw.de/datenschutz/">lgl-bw.de/datenschutz</a></li>
+    <li><strong>Bayern:</strong> Landesamt für Digitalisierung, Breitband und Vermessung (LDBV), München<br><span class="host">wmtsod1.bayernwolke.de</span> · <a href="https://www.ldbv.bayern.de/service/datenschutz.html">ldbv.bayern.de – Datenschutz</a></li>
+    <li><strong>Berlin und Brandenburg:</strong> Landesvermessung und Geobasisinformation Brandenburg (LGB), Frankfurt (Oder); ein gemeinsamer Dienst<br><span class="host">isk.geobasis-bb.de</span> · <a href="https://geobasis-bb.de/lgb/de/datenschutz/">geobasis-bb.de/lgb/de/datenschutz</a></li>
+    <li><strong>Bremen und Bremerhaven:</strong> Landesamt GeoInformation Bremen; zwei Adressen<br><span class="host">geodienste.bremen.de</span> · <a href="https://www.geo.bremen.de/datenschutzerklaerung-12126">geo.bremen.de – Datenschutzerklärung</a></li>
+    <li><strong>Hamburg:</strong> Landesbetrieb Geoinformation und Vermessung (LGV), Hamburg<br><span class="host">geodienste.hamburg.de</span> · <a href="https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/aemter-und-landesbetrieb/landesbetrieb-geoinformation-und-vermessung/wir-ueber-uns/impressum-244098">hamburg.de – Datenschutzerklärung des LGV</a></li>
+    <li><strong>Hessen:</strong> Hessisches Landesamt für Bodenmanagement und Geoinformation (HLBG), Wiesbaden<br><span class="host">www.gds-srv.hessen.de</span> · <a href="https://hvbg.hessen.de/datenschutz">hvbg.hessen.de/datenschutz</a></li>
+    <li><strong>Mecklenburg-Vorpommern:</strong> Landesamt für innere Verwaltung (LAiV), Schwerin<br><span class="host">www.geodaten-mv.de</span> · <a href="https://www.geoportal-mv.de/portal/Sonstiges/Datenschutz">geoportal-mv.de – Datenschutz</a></li>
+    <li><strong>Niedersachsen:</strong> Landesamt für Geoinformation und Landesvermessung (LGLN), Hannover<br><span class="host">opendata.lgln.niedersachsen.de</span> · <a href="https://www.lgln.niedersachsen.de/wir_ueber_uns/datenschutz/datenschutz-im-lgln-138166.html">lgln.niedersachsen.de – Datenschutz</a></li>
+    <li><strong>Nordrhein-Westfalen:</strong> Geobasis NRW, Bezirksregierung Köln<br><span class="host">www.wms.nrw.de</span> · <a href="https://www.bezreg-koeln.nrw.de/datenschutz">bezreg-koeln.nrw.de/datenschutz</a></li>
+    <li><strong>Rheinland-Pfalz:</strong> Landesamt für Vermessung und Geobasisinformation, Koblenz<br><span class="host">geo4.service24.rlp.de</span> · <a href="https://lvermgeo.rlp.de/wichtige-informationen/datenschutz">lvermgeo.rlp.de – Datenschutz</a></li>
+    <li><strong>Saarland:</strong> Landesamt für Vermessung, Geoinformation und Landentwicklung (LVGL), Saarbrücken<br><span class="host">geoportal.saarland.de</span> · <a href="https://geoportal.saarland.de/article/Datenschutz/">geoportal.saarland.de – Datenschutz</a></li>
+    <li><strong>Sachsen:</strong> Landesamt für Geobasisinformation Sachsen (GeoSN), Dresden<br><span class="host">geodienste.sachsen.de</span> · keine eigene Datenschutzerklärung für den Kartendienst gefunden; allgemein: <a href="https://www.sachsen.de/datenschutz.html">sachsen.de/datenschutz</a></li>
+    <li><strong>Sachsen-Anhalt:</strong> Landesamt für Vermessung und Geoinformation, Magdeburg<br><span class="host">www.geodatenportal.sachsen-anhalt.de</span> · <a href="https://www.lvermgeo.sachsen-anhalt.de/datei/anzeigen/id/13910,501/2025_allgemeine_datenschutzerkl_rung_v3.3_b.pdf">Allgemeine Datenschutzerklärung (PDF)</a></li>
+    <li><strong>Schleswig-Holstein:</strong> Landesamt für Vermessung und Geoinformation (LVermGeo SH), Kiel<br><span class="host">dienste.gdi-sh.de</span> · <a href="https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/LVERMGEOSH/LVermGeoShBilderPdf/pdfGesetzErlassVerordnung/datenschutz2026.pdf?__blob=publicationFile&amp;v=2">Datenschutzerklärung des LVermGeo SH (PDF)</a></li>
+    <li><strong>Thüringen:</strong> Thüringer Landesamt für Bodenmanagement und Geoinformation (TLBG), Erfurt<br><span class="host">www.geoproxy.geoportal-th.de</span> · <a href="https://geoportal.thueringen.de/datenschutz">geoportal.thueringen.de/datenschutz</a></li>
+  </ul>
 </article>
 <article class="svc">
   <h4>OpenTopoMap</h4>
@@ -534,7 +566,7 @@
 <p>Diese Datenschutzerklärung wird angepasst, wenn sich die App, die abgerufenen Dienste oder die Rechtslage ändern. Es gilt die jeweils hier veröffentlichte Fassung; das Datum steht oben.</p>
 
 <footer>
-  Flight Buddy · Datenschutzerklärung · Stand: 11. November 2026
+  Flight Buddy · Datenschutzerklärung · Stand: 29. Dezember 2026
 </footer>
 
 </main>
