@@ -5,3 +5,5 @@ Datenschutzerklärung der App **Flight Buddy** für Android und iOS, veröffentl
 **https://flight-buddy.pages.dev/**
 
 Die Seite besteht nur aus `index.html` (ohne Cookies, Skripte oder externe Inhalte) und dem App-Symbol `icon.png`.
+
+Der Branch `gh-pages` enthält nur die Weiterleitung von der alten Adresse `https://lenzbert.github.io/FlightBuddyPrivacy/` (ältere App-Versionen).
