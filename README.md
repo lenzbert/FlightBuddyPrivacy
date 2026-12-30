@@ -1,7 +1,7 @@
 # Flight Buddy – Datenschutzerklärung
 
-Datenschutzerklärung der App **Flight Buddy** für Android und iOS, veröffentlicht über GitHub Pages:
+Datenschutzerklärung der App **Flight Buddy** für Android und iOS, veröffentlicht über Cloudflare Pages (Projekt `flight-buddy`):
 
-**https://lenzbert.github.io/FlightBuddyPrivacy/**
+**https://flight-buddy.pages.dev/**
 
 Die Seite besteht nur aus `index.html` (ohne Cookies, Skripte oder externe Inhalte) und dem App-Symbol `icon.png`.
